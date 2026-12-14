@@ -1,5 +1,5 @@
 # Introduction
-This is a collection of notes taken for the British Columbia Institute of Technology (BCIT)'s Computer Systems Technology (CST) program. If interested, please download all the items listed under the [Requirements] tab below. 
+This is a collection of notes taken for the British Columbia Institute of Technology (BCIT)'s Computer Systems Technology (CST) program. If interested, please download all the items listed under the Requirements tab below. 
 
 Then, navigate to the term's `Start_Here.md` file to browse the notes for that term.
 # Requirements
@@ -19,7 +19,7 @@ Once you have Obsidian downloaded with the Excalidraw plugin, you should be able
 3) All file names must be in in Pascal Snake Case (snake case, but capitalize the first letter of each word) like `Python_Iterables.md`, `C_Pointers.md`, or `Java_Abstract_Data_Type.md`. Notice that the very first word is the primary tag used in the note.
 4) Each note should include at least one tag. Note tags help with the organizing of all the notes in this repository. 
 	1) For example, `COMP2522 - Object Oriented Programming 1` will teach in `Java`. The primary tag should be `Java` as it's the main encompassing subject.
-5) Each note should be atomic; Do not bundle an entire 2-hour lecture into a single note, as was done under the "Bad_Examples" notes (["bad" example here](obsidian://open?vault=The-CST-DTC-Codex&file=Extras%2FBad_Examples%2FCOMP1537%20Week%209%20-%20Lecture)).  
+5) Each note should be atomic; Do not bundle an entire 2-hour lecture into a single note, as was done under the "Bad_Examples" notes (["bad" example here](Extras/Bad_Examples/COMP1537 Week 9 - Lecture)).  
 	1) Continuing 4.1 above, `COMP2522` teaches Abstract Data Types (ADT); this could be its own note called `Java_Abstract_Data_Type.md` (or atomize it into further, smaller notes that are linked to/from this note).
 	2) Every topic inside each note should include proper headings, as was done under the "Good_Examples" notes. If the heading/topic feels unrelated to the rest of the note, consider breaking that heading up into a separate note.
 6) All notes must be linked. You should be able to access every note by clicking through the linked notes. Try to mimic wiki pages.
@@ -33,5 +33,5 @@ Once you have Obsidian downloaded with the Excalidraw plugin, you should be able
 	3) For any other images (e.g., screenshots with no annotations) simply paste the image in the note. 
 		1) Ensure the image is saved inside the `Images` directory (under `Extras`). This is simply for organization purposes. 
 8) Special Considerations
-	1) Math equations: Ideally use LaTeX as it looks the cleanest (see [this note](obsidian://open?vault=The-CST-DTC-Codex&file=Extras%2FBad_Examples%2FCOMP1113%20Week%201%20-%20Lecture) as an example). However, this is extremely time-consuming. Acceptable alternative is to create hand-written math notes through an Excalidraw drawing (and ensure your writing is legible). 
+	1) Math equations: Ideally use LaTeX as it looks the cleanest (see [this note](Extras/Bad_Examples/COMP1113 Week 1 - Lecture) as an example). However, this is extremely time-consuming. Acceptable alternative is to create hand-written math notes through an Excalidraw drawing (and ensure your writing is legible). 
 	2) Code Snippets: Group all code inside code snippets. Also include the language you use (as done here under this "Good_Examples" note), so people's Obsidian theme can color-code things.
