@@ -33,5 +33,5 @@ Once you have Obsidian downloaded with the Excalidraw plugin, you should be able
 	3) For any other images (e.g., screenshots with no annotations) simply paste the image in the note. 
 		1) Ensure the image is saved inside the `Images` directory (under `Extras`). This is simply for organization purposes. 
 8) Special Considerations
-	1) Math equations: Ideally use LaTeX as it looks the cleanest (see [this note](Extras/Bad_Examples/COMP1113 Week 1 - Lecture) as an example). However, this is extremely time-consuming. Acceptable alternative is to create hand-written math notes through an Excalidraw drawing (and ensure your writing is legible). 
+	1) Math equations: Ideally use LaTeX as it looks the cleanest (see [this note](Extras/Bad_Examples/COMP1113_Week_1_Lecture) as an example). However, this is extremely time-consuming. Acceptable alternative is to create hand-written math notes through an Excalidraw drawing (and ensure your writing is legible). 
 	2) Code Snippets: Group all code inside code snippets. Also include the language you use (as done here under this "Good_Examples" note), so people's Obsidian theme can color-code things.
