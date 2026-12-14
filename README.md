@@ -26,7 +26,7 @@ Once you have Obsidian downloaded with the Excalidraw plugin, you should be able
 3) All file names must be in in Pascal Snake Case (snake case, but capitalize the first letter of each word) like `Python_Iterables.md`, `C_Pointers.md`, or `Java_Abstract_Data_Type.md`. Notice that the very first word is the primary tag used in the note.
 4) Each note should include at least one tag. Note tags help with the organizing of all the notes in this repository. 
 	1) For example, `COMP2522 - Object Oriented Programming 1` will teach in `Java`. The primary tag should be `Java` as it's the main encompassing subject.
-5) Each note should be atomic; Do not bundle an entire 2-hour lecture into a single note, as was done under the "Bad_Examples" notes (["bad" example here](Extras/Bad_Examples/COMP1537_Week_9_Lecture)).  
+5) Each note should be atomic; Do not bundle an entire 2-hour lecture into a single note, as was done under the "Bad_Examples" notes (["bad" example here](Extras/Bad_Examples/COMP1537_Week_9_Lecture.md)).  
 	1) Continuing 4.1 above, `COMP2522` teaches Abstract Data Types (ADT); this could be its own note called `Java_Abstract_Data_Type.md` (or atomize it into further, smaller notes that are linked to/from this note).
 	2) Every topic inside each note should include proper headings, as was done under the "Good_Examples" notes. If the heading/topic feels unrelated to the rest of the note, consider breaking that heading up into a separate note.
 6) All notes must be linked. You should be able to access every note by clicking through the linked notes. Try to mimic wiki pages.

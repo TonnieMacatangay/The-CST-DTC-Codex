@@ -4,21 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "137780a8db5d258d",
+        "id": "016f334370aa2a8b",
         "type": "tabs",
         "children": [
           {
-            "id": "5cef91e321018ba9",
+            "id": "007711b121356cd7",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Term_2/COMP2522.md",
+                "file": "Term_2/Start_Here.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "COMP2522"
+              "title": "Start_Here"
             }
           }
         ]
@@ -99,7 +99,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Term_2/COMP2522.md",
+                "file": "Term_2/Start_Here.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -118,7 +118,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Term_2/COMP2522.md",
+                "file": "Term_2/Start_Here.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -161,7 +161,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Term_2/COMP2522.md",
+                "file": "Term_2/Start_Here.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -187,12 +187,13 @@
       "bases:Create new base": false
     }
   },
-  "active": "5cef91e321018ba9",
+  "active": "007711b121356cd7",
   "lastOpenFiles": [
-    "Term_2/Start_Here.md",
     "Term_2/COMP2522.md",
-    "Term_2/COMP2510.md",
+    "Term_2/Start_Here.md",
     "README.md",
+    "Extras/Bad_Examples/COMP1537_Week_9_Lecture.md",
+    "Term_2/COMP2510.md",
     "Extras/Customizations.md",
     "read more here.md",
     "Extras/Bad_Examples/COMP1113_Week_1_Lecture.md",
@@ -215,7 +216,6 @@
     "Extras/Templates",
     "Term_2/COMP2522_Week_1.md",
     "Extras/Images",
-    "Extras/Bad_Examples/COMP1537_Week_9_Lecture.md",
     "COMP1537.md",
     "Extras",
     "Extras/Bad_Examples",
