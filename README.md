@@ -1,7 +1,7 @@
 # Introduction
 This is a collection of notes taken for the British Columbia Institute of Technology (BCIT)'s Computer Systems Technology (CST) program.
 
-If interested, you must use Obsidian MD to view the notes, as links are not guaranteed to work without it. Install the items listed under "Requirements" below. Then, navigate to the term's `Start_Here.md` file to browse the notes for that term./
+If interested, you must use Obsidian MD to view the notes, as links are not guaranteed to work without it. Install the items listed under "Requirements" below. Then, navigate to the term's `Start_Here.md` file to browse the notes for that term.
 
 Quick reference: [Click here to start with Term 2 notes](/Term_2/Start_Here.md).
 
