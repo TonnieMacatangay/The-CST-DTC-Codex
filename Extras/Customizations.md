@@ -1,0 +1,1 @@
+1) Settings -> Files and Links -> Disable `Use [[WikiLinks]]`. This way, our links can work if people visit the notes through GitHub.

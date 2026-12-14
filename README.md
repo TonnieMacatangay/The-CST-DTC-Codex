@@ -1,12 +1,17 @@
 # Introduction
-This is a collection of notes taken for the British Columbia Institute of Technology (BCIT)'s Computer Systems Technology (CST) program. If interested, please download all the items listed under the Requirements tab below. 
+This is a collection of notes taken for the British Columbia Institute of Technology (BCIT)'s Computer Systems Technology (CST) program.
 
-Then, navigate to the term's `Start_Here.md` file to browse the notes for that term.
+If interested, you must use Obsidian MD to view the notes, as links are not guaranteed to work without it. Install the items listed under "Requirements" below. Then, navigate to the term's `Start_Here.md` file to browse the notes for that term.
+
 # Requirements
+## Installation Requirements
 1) First, `git clone` this repository locally, on your device. Then, download Obsidian MD.
 2) [Obsidian MD](https://obsidian.md/) is used to view the markdown files in this repository. Once installed, a prompt with "Open folder as vault" will appear. Click the `Open` button and select this folder that you just cloned. You should now be able to read all the markdown files in the repository. You will also need these plugins:
 3) [Excalidraw Plugin](https://community.obsidian.md/plugins/obsidian-excalidraw-plugin) is the only mandatory plugin required to work with some of the markdown files in this repository.
-Once you have Obsidian downloaded with the Excalidraw plugin, you should be able to view the `.md` files inside this repository. However, you may want to further customize your Obsidian Vault. You can [[read more here]] for optional customization.
+
+## Setup and Settings
+Moving forwards, the links listed below (and in the rest of the file) 
+Once you have Obsidian downloaded with the Excalidraw plugin, you should be able to view the `.md` files inside this repository. However, you may want to further customize your Obsidian Vault. You can [read more here](/Extras/Customizations.md) for optional customization.
 
 # Guidelines
  Below are the standards and guidelines that must be followed when creating and pushing new notes to this repository. 
@@ -33,5 +38,5 @@ Once you have Obsidian downloaded with the Excalidraw plugin, you should be able
 	3) For any other images (e.g., screenshots with no annotations) simply paste the image in the note. 
 		1) Ensure the image is saved inside the `Images` directory (under `Extras`). This is simply for organization purposes. 
 8) Special Considerations
-	1) Math equations: Ideally use LaTeX as it looks the cleanest (see [this note](Extras/Bad_Examples/COMP1113_Week_1_Lecture) as an example). However, this is extremely time-consuming. Acceptable alternative is to create hand-written math notes through an Excalidraw drawing (and ensure your writing is legible). 
+	1) Math equations: Ideally use LaTeX as it looks the cleanest (see [this note](Extras/Bad_Examples/COMP1113_Week_1_Lecture.md) as an example). However, this is extremely time-consuming. Acceptable alternative is to create hand-written math notes through an Excalidraw drawing (and ensure your writing is legible). 
 	2) Code Snippets: Group all code inside code snippets. Also include the language you use (as done here under this "Good_Examples" note), so people's Obsidian theme can color-code things.
