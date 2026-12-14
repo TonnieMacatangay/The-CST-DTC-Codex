@@ -1,0 +1,1 @@
+<span style="color:<% await tp.system.prompt("Color:")%>"><% tp.file.selection() %></span>

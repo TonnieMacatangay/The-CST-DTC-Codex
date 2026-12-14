@@ -1,0 +1,227 @@
+{
+  "main": {
+    "id": "3ad060ed6a8ff739",
+    "type": "split",
+    "children": [
+      {
+        "id": "46fca9af635d09cf",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "e8989f17a8f3e3c6",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Extras/Templates/!Templates Explained.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "!Templates Explained"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "6f47cc130ab70ea7",
+    "type": "split",
+    "children": [
+      {
+        "id": "4110a0e99e081cc4",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "7d5d739ec3c7b304",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "c4aecf1d1092694e",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "274adf8cc32f21c7",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "7b356bccd15bf341",
+    "type": "split",
+    "children": [
+      {
+        "id": "5db15d21480783fb",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "f17477f5eb234d9e",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Extras/Templates/!Templates Explained.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks"
+            }
+          },
+          {
+            "id": "b8dc77305ecf893b",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Extras/Templates/!Templates Explained.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links"
+            }
+          },
+          {
+            "id": "1e8f64cc53ceca2a",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "48f59a6010fabdea",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "bad3ca137d9c03f1",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Extras/Templates/!Templates Explained.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "e8989f17a8f3e3c6",
+  "lastOpenFiles": [
+    "Extras/Templates/Spoiler Warning.md",
+    "Extras/Templates/!Templates Explained.md",
+    "Extras/Templates/Underline.md",
+    "Extras/Templates/Tooltip.md",
+    "Extras/Templates/Superscript.md",
+    "Extras/Templates/Subscript.md",
+    "Extras/Templates/Highlight.md",
+    "Extras/Templates/Create new Task.md",
+    "Extras/Templates/Create new Tag.md",
+    "Extras/Templates/Create new Standard Note.md",
+    "Extras/Templates/Create new Journal File.md",
+    "Extras/Templates/Create new Journal Entry.md",
+    "Extras/Templates/Create new Index.md",
+    "Extras/Templates/Colour Text.md",
+    "Create new Tag.md",
+    "README.md",
+    "Extras/Templates",
+    "Extras/Bad_Examples/COMP1113 Week 1 - Lecture.md",
+    "Term_2/Start_Here.md",
+    "Term_2/COMP2522_Week_1.md",
+    "Extras/Images",
+    "Extras/Bad_Examples/COMP1537 Week 9 - Lecture.md",
+    "COMP1537.md",
+    "Term_2/Java_Standard_Program_Structure.md",
+    "Term_2/COMP2522.md",
+    "Python Generators.md",
+    "Term_2/COMP2522_Week_2.md",
+    "Term_2/COMP2510.md",
+    "Extras",
+    "Extras/Bad_Examples",
+    "Extras/Good_Examples",
+    "Term 2/Term 2",
+    "Term_2",
+    "Term_1"
+  ]
+}

@@ -1,0 +1,1 @@
+<abbr title="<% await tp.system.prompt("Tooltip:")%>"><% tp.file.selection() %></abbr>

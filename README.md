@@ -1,1 +1,37 @@
-# CST-Fall-2026-Compendium
+# Introduction
+This is a collection of notes taken for the British Columbia Institute of Technology (BCIT)'s Computer Systems Technology (CST) program. If interested, please download all the items listed under the [Requirements] tab below. 
+
+Then, navigate to the term's `Start_Here.md` file to browse the notes for that term.
+# Requirements
+1) First, `git clone` this repository locally, on your device. Then, download Obsidian MD.
+2) [Obsidian MD](https://obsidian.md/) is used to view the markdown files in this repository. Once installed, a prompt with "Open folder as vault" will appear. Click the `Open` button and select this folder that you just cloned. You should now be able to read all the markdown files in the repository. You will also need these plugins:
+3) [Excalidraw Plugin](https://community.obsidian.md/plugins/obsidian-excalidraw-plugin) is the only mandatory plugin required to work with some of the markdown files in this repository.
+Once you have Obsidian downloaded with the Excalidraw plugin, you should be able to view the `.md` files inside this repository. However, you may want to further customize your Obsidian Vault. You can [[read more here]] for optional customization.
+
+# Guidelines
+ Below are the standards and guidelines that must be followed when creating and pushing new notes to this repository. 
+ 1) Please do not simply `git push` messy/unfinished notes into this repository. All the notes in this repository should be complete (at a minimum - notes in this repository should be ready to be shared to others, and should be easy to look back upon).
+	 1) Under the project's `Extras` directory, there are `Good Examples` and `Bad Examples` directories. Please refer to the examples there as general guidelines.
+2) Only push (your own, hand-typed) Lecture notes into this repository. Do NOT push assignment/lab solutions, answers, and any derivatives as those are considered to be violations of academic integrity. 
+	1) Even if the instructor shares code/tips/etc., for the entire class to help with a lab/assignment, do NOT push that to this repository.
+	2) Do NOT push lecture notes/slides straight from the instructor to this repository. Those notes/slides are under the instructor's copyright and we do not have permission to paste them here. You will get more out of taking notes if you re-write them in your own words.
+	3) Please also minimize AI use when writing notes. Ideally, you have an easier time remembering the notes you've written (rather than the notes you read off AI).
+3) All file names must be in in Pascal Snake Case (snake case, but capitalize the first letter of each word) like `Python_Iterables.md`, `C_Pointers.md`, or `Java_Abstract_Data_Type.md`. Notice that the very first word is the primary tag used in the note.
+4) Each note should include at least one tag. Note tags help with the organizing of all the notes in this repository. 
+	1) For example, `COMP2522 - Object Oriented Programming 1` will teach in `Java`. The primary tag should be `Java` as it's the main encompassing subject.
+5) Each note should be atomic; Do not bundle an entire 2-hour lecture into a single note, as was done under the "Bad_Examples" notes (["bad" example here](obsidian://open?vault=The-CST-DTC-Codex&file=Extras%2FBad_Examples%2FCOMP1537%20Week%209%20-%20Lecture)).  
+	1) Continuing 4.1 above, `COMP2522` teaches Abstract Data Types (ADT); this could be its own note called `Java_Abstract_Data_Type.md` (or atomize it into further, smaller notes that are linked to/from this note).
+	2) Every topic inside each note should include proper headings, as was done under the "Good_Examples" notes. If the heading/topic feels unrelated to the rest of the note, consider breaking that heading up into a separate note.
+6) All notes must be linked. You should be able to access every note by clicking through the linked notes. Try to mimic wiki pages.
+	1) The linking of notes is just for organization purposes, ensuring that each note is easily accessible; In practice, people would likely search or navigate through the directories to select whatever they need, bypassing all the clicks needed to reach a certain note. 
+7) Images should be kept at a minimum (concerns regarding file sizes). 
+	1) If you plan to insert a flow chart, graph, or diagram, consider looking into [mermaid.js](https://mermaid.js.org/intro/) diagrams and charts. This allows you to create diagrams through pure markdown, and if the diagram needs to be changed in the future, it can be done easily without needing the original image.
+	2) If you'd like to insert an image with your own annotations or a drawing you created yourself, you must create a blank Excalidraw drawing for the note (each note will have one drawing that holds any number of photos, pdfs, etc.). This method allows future editors to come back and make any changes to the drawing. Steps:
+		1) First, paste the image(s) into a blank Excalidraw drawing that mimics the name of the note (e.g., for `C_Pointers.md`, create a `C_Pointers_drawing.md`)
+		2) Then, create all your annotations inside that drawing and create a `frame` around the object you want to insert into your notes. Feel free to create multiple `frame`s if you want to insert multiple images into your notes.
+		3) Lastly, link the `frame`(s) inside your note.
+	3) For any other images (e.g., screenshots with no annotations) simply paste the image in the note. 
+		1) Ensure the image is saved inside the `Images` directory (under `Extras`). This is simply for organization purposes. 
+8) Special Considerations
+	1) Math equations: Ideally use LaTeX as it looks the cleanest (see [this note](obsidian://open?vault=The-CST-DTC-Codex&file=Extras%2FBad_Examples%2FCOMP1113%20Week%201%20-%20Lecture) as an example). However, this is extremely time-consuming. Acceptable alternative is to create hand-written math notes through an Excalidraw drawing (and ensure your writing is legible). 
+	2) Code Snippets: Group all code inside code snippets. Also include the language you use (as done here under this "Good_Examples" note), so people's Obsidian theme can color-code things.
