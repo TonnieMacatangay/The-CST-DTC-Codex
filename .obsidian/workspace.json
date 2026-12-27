@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Extras/Guidelines.md",
+                "file": "README.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Guidelines"
+              "title": "README"
             }
           }
         ]
@@ -98,14 +98,14 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Extras/Guidelines.md",
+                "file": "README.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
                 "showSearch": false,
                 "searchQuery": "",
                 "backlinkCollapsed": false,
-                "unlinkedCollapsed": true
+                "unlinkedCollapsed": false
               },
               "icon": "links-coming-in",
               "title": "Backlinks"
@@ -190,9 +190,9 @@
   },
   "active": "7ea48a761e5d7498",
   "lastOpenFiles": [
+    "Extras/Customizations/Customizations.md",
     "README.md",
     "Extras/Guidelines.md",
-    "Extras/Customizations/Customizations.md",
     "Extras/Bad_Examples/COMP1113_Week_1_Lecture.md",
     "Extras/Bad_Examples/COMP1537_Week_9_Lecture.md",
     "Extras/Bad_Examples/COMP1510_Week_4_Lecture.md",
