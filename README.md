@@ -1,15 +1,12 @@
 # Introduction
 This is a collection of notes taken for the British Columbia Institute of Technology (BCIT)'s Computer Systems Technology (CST) program (Term 2 onwards).
 
-In the meantime (Term 2), this vault is meant to be experimental! Be messy and go wild with what's written here. The main goal for Term 2 is to figure out how to format the notes taken in Term 3 onwards. Try out as many plugins as needed. Experiment with note layouts, formats, organization, whatever. Try your best to maintain some level of organization (because others still need to comprehend the notes) but do spend some time exploring and refining your personal note-taking skills. 
-
-There's a LOT of writing under the "Guidelines" section below, but it really shouldn't matter at this stage (Term 2). For now, consider it a placeholder for where the "best note-taking practices" will eventually be written to.
+In the meantime (Term 2), this vault is meant to be experimental. The main goal during Term 2 is to figure out how to format the notes taken in Term 3 onwards. Try out as many plugins as needed. Experiment with note layouts, formats, organization, whatever. Try your best to maintain some level of organization (because others still need to comprehend the notes) but do spend time exploring and refining your personal note-taking skills. 
 
 If interested in reading/writing/contributing to this repository, you must use Obsidian MD to view the notes, as links and viewing notes are not guaranteed to work without it. Install the items listed under "Requirements" below. Then, navigate to the term's `Start_Here.md` file to browse the notes for that term.
 
-Quick reference: [Click here to start with Term 2 notes](/Term_2/Start_Here.md).
+[Click here to start with Term 2 notes](/Term_2/Start_Here.md).
 # Requirements
-## Installation Requirements
 1) First, `git clone` this repository locally, on your device. Then, download Obsidian MD.
 2) [Obsidian MD](https://obsidian.md/) is used to view the markdown files in this repository. Once installed, a prompt with "Open folder as vault" will appear. Click the `Open` button and select this folder that you just cloned. You should now be able to read the markdown files in the repository. However, a few notes require specific plugin(s).
 > [!warning]- Plugin Warning
@@ -27,7 +24,6 @@ Quick reference: [Click here to start with Term 2 notes](/Term_2/Start_Here.md).
 	3) `Settings` -> `Files and Links` -> For `Default location for new attachments`, change to `In the folder specified below` -> For `Attachment folder path` Select `Extras/Images`
 
 After that, you should be able to read/edit these notes. Feel free to reach out to any of the main contributors on this repository if you have any questions.
-
 Further (optional) reading below.
 ## Setup and Settings
 Refer to [the Customizations](/Extras/Customizations/Customizations) if you'd like to further customize your Obsidian application with personal settings, themes, plugins, etc.

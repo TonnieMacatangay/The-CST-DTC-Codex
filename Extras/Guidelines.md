@@ -1,4 +1,4 @@
-Note, the guidelines listed below are a work-in-progress. These will NOT be enforced until Term 3, once contributors have further refined their note-taking skills. 
+Note, the guidelines listed below are a work-in-progress. These will NOT be enforced until Term 3, once contributors have further refined their note-taking skills and can comfortably follow a proper standard.
 
 In the meantime, just try to make any new notes somewhat match the existing notes under `/Term_2`.
 
