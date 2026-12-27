@@ -1,3 +1,7 @@
 {
-  "useMarkdownLinks": true
+  "useMarkdownLinks": true,
+  "showUnsupportedFiles": true,
+  "newFileLocation": "folder",
+  "attachmentFolderPath": "Extras/Images",
+  "newFileFolderPath": "Term_2"
 }

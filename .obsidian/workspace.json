@@ -4,16 +4,16 @@
     "type": "split",
     "children": [
       {
-        "id": "016f334370aa2a8b",
+        "id": "a615a701c2b6c62d",
         "type": "tabs",
         "children": [
           {
-            "id": "007711b121356cd7",
+            "id": "8390c8dd065ced88",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "README.md",
+                "file": "Extras/Customizations/Customizations.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,10 +21,28 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "README"
+              "title": "Customizations"
+            }
+          },
+          {
+            "id": "cd1575e801846e8c",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Extras/Customizations/Customizations.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "Customizations"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -37,21 +55,6 @@
         "id": "4110a0e99e081cc4",
         "type": "tabs",
         "children": [
-          {
-            "id": "7d5d739ec3c7b304",
-            "type": "leaf",
-            "state": {
-              "type": "file-explorer",
-              "state": {
-                "sortOrder": "alphabetical",
-                "autoReveal": false,
-                "showSearch": false,
-                "searchQuery": ""
-              },
-              "icon": "lucide-folder-closed",
-              "title": "Files"
-            }
-          },
           {
             "id": "c4aecf1d1092694e",
             "type": "leaf",
@@ -81,12 +84,23 @@
               "icon": "lucide-bookmark",
               "title": "Bookmarks"
             }
+          },
+          {
+            "id": "531c9b8d79ba77ba",
+            "type": "leaf",
+            "state": {
+              "type": "notebook-navigator",
+              "state": {},
+              "icon": "notebook-navigator",
+              "title": "Notebook Navigator"
+            }
           }
-        ]
+        ],
+        "currentTab": 2
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 375.8828125
   },
   "right": {
     "id": "7b356bccd15bf341",
@@ -102,7 +116,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "README.md",
+                "file": "Extras/Customizations/Customizations.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -187,44 +201,48 @@
       "daily-notes:Open today's daily note": false,
       "templates:Insert template": false,
       "command-palette:Open command palette": false,
-      "bases:Create new base": false
+      "bases:Create new base": false,
+      "obsidian-excalidraw-plugin:New drawing": false,
+      "notebook-navigator:Notebook Navigator": false
     }
   },
-  "active": "007711b121356cd7",
+  "active": "531c9b8d79ba77ba",
   "lastOpenFiles": [
     "Extras/Bad_Examples/COMP1113_Week_1_Lecture.md",
-    "README.md",
-    "Extras/Images",
-    "Extras/Customizations.md",
-    "Term_2/Java_Standard_Program_Structure.md",
-    "Term_2/Start_Here.md",
-    "Untitled.md",
-    "Term_2/COMP2522.md",
     "Extras/Bad_Examples/COMP1537_Week_9_Lecture.md",
-    "Term_2/COMP2510.md",
-    "read more here.md",
-    "Extras/Bad_Examples/COMP1113.md",
-    "Extras/Templates/!Templates Explained.md",
-    "Extras/Templates/Spoiler Warning.md",
-    "Extras/Templates/Underline.md",
-    "Extras/Templates/Tooltip.md",
-    "Extras/Templates/Superscript.md",
-    "Extras/Templates/Subscript.md",
-    "Extras/Templates/Highlight.md",
-    "Extras/Templates/Create new Task.md",
-    "Extras/Templates/Create new Tag.md",
-    "Extras/Templates/Create new Standard Note.md",
+    "Extras/Guidelines.md",
+    "README.md",
+    "Extras/Customizations/Customizations.md",
+    "Extras/Bad_Examples/COMP1510_Week_4_Lecture.md",
+    "Term_2/Start_Here.md",
+    "Term_2/COMP2522_Week_2.md",
+    "Term_2/COMP2522_Week_1.md",
+    "Term_2/COMP2522.md",
+    "Term_2/Java_Standard_Program_Structure.md",
     "Extras/Templates/Create new Journal File.md",
-    "Extras/Templates/Create new Journal Entry.md",
     "Extras/Templates/Create new Index.md",
     "Extras/Templates/Colour Text.md",
+    "Extras/Templates/!Templates Explained.md",
+    "Extras/Templates/Create new Tag.md",
+    "Extras/Templates/Highlight.md",
+    "Extras/Templates/Underline.md",
+    "Term_2/COMP2510.md",
+    "Untitled",
+    "Extras/Customizations/tonnie_settings",
+    "Extras/Customizations",
+    "Extras/Templates/Tooltip.md",
+    "Extras/Templates/Spoiler Warning.md",
+    "Extras/Images",
+    "Untitled.md",
+    "read more here.md",
+    "Extras/Bad_Examples/COMP1113.md",
+    "Extras/Templates/Superscript.md",
+    "Extras/Templates/Subscript.md",
     "Extras/Templates",
     "Extras/Images",
     "Extras",
     "Extras/Bad_Examples",
     "Extras/Good_Examples",
-    "Term 2/Term 2",
-    "Term_2",
-    "Term_1"
+    "Term 2/Term 2"
   ]
 }
