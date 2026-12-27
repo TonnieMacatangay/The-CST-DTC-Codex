@@ -15,7 +15,10 @@
               "state": {
                 "file": "README.md",
                 "mode": "source",
-                "source": false
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
               "title": "README"
@@ -189,9 +192,10 @@
   },
   "active": "007711b121356cd7",
   "lastOpenFiles": [
+    "Untitled.md",
+    "README.md",
     "Term_2/Start_Here.md",
     "Term_2/COMP2522.md",
-    "README.md",
     "Extras/Bad_Examples/COMP1537_Week_9_Lecture.md",
     "Term_2/COMP2510.md",
     "Extras/Customizations.md",
@@ -216,7 +220,6 @@
     "Extras/Templates",
     "Term_2/COMP2522_Week_1.md",
     "Extras/Images",
-    "COMP1537.md",
     "Extras",
     "Extras/Bad_Examples",
     "Extras/Good_Examples",
