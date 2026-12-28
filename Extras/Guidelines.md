@@ -12,11 +12,11 @@ Below are the standards and guidelines that must be followed when creating and p
 3) All file names must be in in Pascal Snake Case (snake case, but capitalize the first letter of each word) like `Python_Iterables.md`, `C_Pointers.md`, or `Java_Abstract_Data_Type.md`. Notice that the very first word is the primary tag used in the note.
 4) Each note should include at least one tag. Note tags help with the organizing of all the notes in this repository. 
 	1) For example, `COMP2522 - Object Oriented Programming 1` course will teach in `Java`. The primary tag of all the notes under that course should be `Java` as it's the main encompassing subject.
-5) Each note should be atomic; Do not bundle an entire 2-hour lecture into a single note, as was done under the "Bad_Examples" notes ([example here](Extras/Bad_Examples/COMP1537_Week_9_Lecture.md)).  
-	1) Continuing 4.1 above, `COMP2522` teaches Abstract Data Types (ADT); this could be its own note called `Java_Abstract_Data_Type.md` (or atomize it into further, smaller notes that are linked to/from this note).
-	2) Every topic inside each note should include proper headings, as was done under the "Good_Examples" notes. If the heading/topic feels unrelated to the rest of the note, consider breaking that heading up into a separate note.
-6) All notes must be linked. You should be able to access every note by clicking through the linked notes. Try to mimic wiki pages (e.g., (Wikipedia)[https://www.wikipedia.org/])
-	1) The linking of notes is just for organization purposes, ensuring that each note is easily accessible; In practice, people would likely search or navigate through the directories to select whatever they need, bypassing all the clicks needed to reach a certain note. 
+5) Each note should be atomic; Do not bundle an entire 2-hour lecture into a single note, as was done under the "Bad_Examples" notes ([example here](Bad_Examples/COMP1537_Week_9_Lecture.md)).  
+	1) Every topic inside each note should include proper headings, as was done under the "Good_Examples" notes. 
+	2) If the heading/topic feels unrelated to the rest of the note, consider breaking that heading up into a separate note.
+6) All notes must be linked. You should be able to access every note by clicking through the linked notes. Try to mimic wiki pages (e.g., [Wikipedia](https://www.wikipedia.org/])).
+	1) The linking of notes is just for organization purposes.
 	2) Report any broken links to any contributors (or fix them yourself).
 7) Do not create new directories for each subject/course/etc. 
 	1) All notes we create should fall under its respective term (**Up For Debate** - maybe just one "Notes folder" )
@@ -29,6 +29,6 @@ Below are the standards and guidelines that must be followed when creating and p
 	3) For any other images (e.g., screenshots with no annotations) simply paste the image in the note. 
 		1) Ensure the image is saved inside the `Images` directory (under `Extras`). This is simply for organization purposes. 
 ## Special Considerations within Notes
-1) Math equations: Ideally use LaTeX as it looks the cleanest (see [this note](Extras/Bad_Examples/COMP1113_Week_1_Lecture.md) as an example). 
+1) Math equations: Ideally use LaTeX as it looks the cleanest (see [this note](Bad_Examples/COMP1113_Week_1_Lecture.md) as an example). 
 	1) However, this is extremely time-consuming. Acceptable alternative is to create (legible) hand-written math notes through an Excalidraw drawing. 
 2) Code Snippets: Group all code inside code snippets, rather than just typing it out in plaintext. Also include the language you use (as done here under this "Good_Examples" note), so people's Obsidian theme can color-code things.

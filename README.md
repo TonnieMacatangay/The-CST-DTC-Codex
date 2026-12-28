@@ -26,7 +26,7 @@ If interested in reading/writing/contributing to this repository, you must use O
 After that, you should be able to read/edit these notes. Feel free to reach out to any of the main contributors on this repository if you have any questions.
 Further (optional) reading below.
 ## Setup and Settings
-Refer to [the Customizations](/Extras/Customizations/Customizations) if you'd like to further customize your Obsidian application with personal settings, themes, plugins, etc.
+Refer to [the Customizations](/Extras/Customizations/Customizations.md) if you'd like to further customize your Obsidian application with personal settings, themes, plugins, etc.
 # Guidelines
 If you'd like to contribute to writing notes, please read [the guidelines](/Extras/Guidelines.md) before `git push`ing your first files. 
 # AI Use
