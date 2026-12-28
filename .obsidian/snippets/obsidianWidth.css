@@ -1,0 +1,11 @@
+body {
+  --file-line-width: 1800px;
+} !important
+
+.MathJax {
+  font-size: 1.15rem;
+}
+
+.two-columns {
+  column-count: var(--column-count, 2);
+}
